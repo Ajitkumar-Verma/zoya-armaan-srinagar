@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A wedding invitation">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Zoya &amp; Armaan | Srinagar</title>
+<meta name="theme-color" content="#223b3f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&family=Nunito+Sans:wght@400;600;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="chinar" viewBox="0 0 100 100"><path d="M50 98l-1-26C40 79 28 80 20 74c4-4 6-8 6-12C16 62 8 56 4 48c8 0 12-2 16-6-6-8-6-18-2-26 6 6 12 10 18 12C38 18 44 8 50 2c6 6 12 16 14 26 6-2 12-6 18-12 4 8 4 18-2 26 4 4 8 6 16 6-4 8-12 14-22 14 0 4 2 8 6 12-8 6-20 5-29-2Z"/></symbol></svg>
+<!-- a pop-up book: each .page turns about its left edge, and .up pieces stand when it opens -->
+<main id="book" aria-label="Invitation book">
+  <article class="page" id="p-cover"><button id="cover" aria-label="Open the book"><span class="gilt"><svg aria-hidden="true"><use href="#chinar"/></svg><span class="t"><span data-t="bride.first"></span><br>&amp; <span data-t="groom.first"></span></span><span class="s">Open the book</span></span></button><button id="skip">Skip the turning</button></article>
+
+  <article class="page" id="p-hero"><div class="sky"><i class="disc up"></i>
+    <svg class="up m1" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V110L60 50l40 36 70-76 60 80 44-40 70 74 56-44v110Z" fill="#8fb3bd"/><path d="M60 50l40 36-22 6-12-10-24 0ZM170 10l60 80-28-12-18 14-20-18-36 0ZM274 50l40 42-26-6-14 8-18-26Z" fill="#fffaf0"/></svg>
+    <svg class="up m2" viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V70l50-34 60 44 70-50 80 56 60-36 80 44v66Z" fill="#4c7f86"/></svg>
+    <svg class="up m3" viewBox="0 0 400 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130V60c20-34 50-30 60-8 14-34 54-30 60 4 20-20 44-10 46 16h70c4-28 30-34 46-14 8-32 48-34 58 0 14-18 48-16 60 10v62Z" fill="#c4451c"/><path d="M0 130V88c30-26 56-14 66 4 24-22 50-10 56 10h160c10-24 40-26 54-8 20-18 48-12 64 4v32Z" fill="#e2892b"/></svg>
+    <div class="lake up"><svg class="shikara" viewBox="0 0 200 90" aria-hidden="true"><path d="M60 50V22h70v28M54 22h82l-10-12H64Z" fill="#d9a441" stroke="#7a3015" stroke-width="2"/><path d="M2 44c40 14 150 14 196-8-14 30-34 40-60 40H60C32 76 12 64 2 44Z" fill="#4a2a1c"/><path d="M66 24v26M95 24v26M124 24v26" stroke="#7a3015" stroke-width="3"/></svg></div></div>
+    <div class="names"><p class="ur" lang="ur" dir="rtl">شادی مبارک</p><h1><span data-t="bride.first"></span> &amp; <span data-t="groom.first"></span></h1><p><span data-t="dateLine"></span><br><span data-t="city"></span></p></div></article>
+
+  <article class="page" id="p-letter"><div class="env up"></div><div class="sheet"><h2>Come for the red leaves</h2><p data-t="message"></p><p class="who"><b><span data-t="bride.first"></span> <span data-t="bride.last"></span></b>daughter of <span data-t="bride.parents"></span></p><p class="who"><b><span data-t="groom.first"></span> <span data-t="groom.last"></span></b>son of <span data-t="groom.parents"></span></p></div></article>
+  <article class="page" id="p-date"><h2>October, leaf by leaf</h2><div id="tree" class="up"></div><p id="day"></p><button class="link" id="save">Add to calendar</button></article>
+  <article class="page" id="p-events"><h2>Unfold the days</h2><div id="folds"></div></article>
+  <article class="page" id="p-venue"><div class="garden"><svg class="up g1" viewBox="0 0 360 200" aria-hidden="true"><path d="M20 200V96h320v104Z" fill="#a9623a"/><path d="M8 96 60 50h240l52 46Z" fill="#5b2c1b"/><path d="M130 50l50-44 50 44Z" fill="#7a3a22"/><g fill="#ffe6b0"><path d="M44 190v-54q20-22 40 0v54zM104 190v-54q20-22 40 0v54zM216 190v-54q20-22 40 0v54zM276 190v-54q20-22 40 0v54z"/></g><path d="M160 200v-68q20-26 40 0v68z" fill="#3a1c12"/></svg><svg class="up g2" viewBox="0 0 360 150" aria-hidden="true"><path d="M46 150c-2-30 0-46 4-60h10c4 16 5 32 4 60ZM300 150c-2-30 0-46 4-60h10c4 16 5 32 4 60Z" fill="#4a2a1c"/><g fill="#c4451c"><circle cx="54" cy="56" r="40"/><circle cx="22" cy="78" r="26"/><circle cx="88" cy="80" r="26"/><circle cx="306" cy="56" r="40"/><circle cx="274" cy="80" r="26"/><circle cx="340" cy="78" r="26"/></g><g fill="#e2892b"><circle cx="44" cy="44" r="16"/><circle cx="76" cy="72" r="13"/><circle cx="296" cy="42" r="16"/><circle cx="330" cy="70" r="13"/></g></svg><i class="path up"></i></div><h2 data-t="venue.name"></h2><p data-t="venue.address"></p><p data-t="venue.note"></p><a class="link" id="map" target="_blank" rel="noopener">Get directions</a></article>
+  <article class="page scroll" id="p-reply"><h2>Write in our book</h2><p data-t="replyBy"></p><form id="reply-form">
+        <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+        <fieldset><legend>Will you join us?</legend><label class="radio"><input type="radio" name="join" value="yes" checked> Yes, gladly</label><label class="radio"><input type="radio" name="join" value="no"> No, with love</label></fieldset>
+        <div class="row coming"><label for="guests">Number of guests</label><span class="stepper"><button type="button" data-step="-1" aria-label="Fewer guests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button><input id="guests" name="guests" value="1" readonly><button type="button" data-step="1" aria-label="More guests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button></span></div>
+        <fieldset class="coming"><legend>Which celebrations?</legend><div id="event-checks"></div></fieldset>
+        <label>A wish for us (optional)<textarea name="wish" rows="2" maxlength="400"></textarea></label>
+        <button class="send">Preview reply</button>
+      </form></article>
+  <article class="page" id="p-end"><svg class="last up" aria-hidden="true"><use href="#chinar"/></svg><p class="ur" lang="ur" dir="rtl">شکریہ</p><h2>See you under the chinars</h2><button class="link" id="again">Read it again</button></article>
+</main>
+<nav id="turner" aria-label="Pages"><button id="prev" aria-label="Previous page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button data-music><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-2.5-2.5A2.5 2.5 0 0 1 9 18ZM19 16a2.5 2.5 0 1 1-2.5-2.5A2.5 2.5 0 0 1 19 16ZM9 9l10-2"/></svg></button><p id="where" aria-live="polite"></p><button id="next" aria-label="Next page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></nav>
+<dialog id="reply-preview" aria-label="Your reply"><div id="reply-text"></div><p id="reply-note">Preview only. Your reply will not be sent.</p><a id="reply-send" class="send" target="_blank" rel="noopener">Send on WhatsApp</a><button class="link" id="reply-close">Close</button></dialog>
+<script src="config.js"></script><script src="core.js"></script><script src="script.js"></script>
+</body>
+</html>
